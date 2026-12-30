@@ -1,12 +1,4 @@
-<a name="start-building"></a>
-
-<p align="center">
-<img src="img/banner-ignite-26.png" alt="Microsoft Ignite 2026" width="100%"/>
-</p>
-
-# [Microsoft Ignite 2026](https://ignite.microsoft.com)
-
-## 🔥LAB690: Ship AI apps fast with Rayfin, a managed backend as a service
+ Ship AI apps fast with Rayfin, a managed backend as a service
 ### Session description
 
 Skip the infrastructure plumbing and ship a real enterprise app. In this hands-on lab, you will build a work-order management app for Contoso DIY with Rayfin, a managed backend as a service. Start from a template, deploy to Microsoft Fabric, add a feature with GitHub Copilot CLI, and bring operational insights back into the app with Rayfin's Semantic Model connector.
@@ -44,16 +36,7 @@ By the end of this session, you will be able to:
 - Visual Studio Code
 - TypeScript
 
-### 📚 Continue your learning
 
-Pick your next step based on your learning style:
-
-| Resource | What you'll get |
-|----------|-----------------|
-| **[Ignite 2026 Next Steps](https://aka.ms/ignite26-next-steps)** | Additional session repos and materials from Microsoft Ignite 2026 |
-| **[Microsoft AI Skills Navigator](https://aka.ms/ignite26-asn)** | Discover AI skills, learning paths, and resources for your next step |
-| **[Microsoft Learn](https://aka.ms/ignite26-learn)** | Official documentation and guided learning paths on these topics |
-| **[Microsoft Foundry Community](https://aka.ms/MicrosoftFoundryDiscord-Ignite26)** | Connect with other learners and experts in our Discord community |
 
 ### 🌟 Microsoft Learn MCP Server
 
@@ -68,21 +51,6 @@ copilot plugin install microsoftdocs/mcp
 **VS Code** — One-click install:  
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_Microsoft_Learn_MCP-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=microsoft-learn&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Flearn.microsoft.com%2Fapi%2Fmcp%22%7D)
 
-For more information, visit the [Learn MCP Server repo](https://aka.ms/learnmcp).
-
-### 👥 Content owners
-
-<table>
-<tr>
-    <td align="center"><a href="https://github.com/christopheranderson">
-        <img src="https://github.com/christopheranderson.png" width="100px;" alt="@christopheranderson"/><br />
-        <sub><b>@christopheranderson</b></sub></a><br />
-            <a href="mailto:andersonc@microsoft.com" title="Email">📧</a>
-    </td>
-</tr></table>
-
-### ⚖️ Trademarks
-
-This project may contain trademarks or logos for projects, products, or services. Authorized use of Microsoft trademarks or logos is subject to and must follow [Microsoft's Trademark & Brand Guidelines](https://www.microsoft.com/legal/intellectualproperty/trademarks/usage/general). Use of Microsoft trademarks or logos in modified versions of this project must not cause confusion or imply Microsoft sponsorship.
+(https://www.microsoft.com/legal/intellectualproperty/trademarks/usage/general). Use of Microsoft trademarks or logos in modified versions of this project must not cause confusion or imply Microsoft sponsorship.
 
 Any use of third-party trademarks or logos are subject to those third-party's policies.
